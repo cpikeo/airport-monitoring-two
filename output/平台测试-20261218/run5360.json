@@ -1,0 +1,115 @@
+[
+  [
+    "redirect",
+    "http://127.0.0.1:5360/#/login"
+  ],
+  [
+    "2s",
+    77,
+    0
+  ],
+  [
+    "16s",
+    141,
+    0
+  ],
+  [
+    "positions",
+    [
+      [
+        "alarm-2d-marker is-person-alarm maplibregl-marker maplibregl-marker-anchor-center",
+        "",
+        "选中定位工牌严重告警，人员进入跑道禁区",
+        526,
+        334,
+        0,
+        0
+      ],
+      [
+        "alarm-2d-marker maplibregl-marker maplibregl-marker-anchor-center",
+        "",
+        "选中车载终端一般告警，车辆进入围界区",
+        772,
+        342,
+        0,
+        0
+      ],
+      [
+        "alarm-2d-marker is-person-alarm maplibregl-marker maplibregl-marker-anchor-center",
+        "",
+        "选中5G-A基站一般告警，人员进入围界区",
+        861,
+        351,
+        0,
+        0
+      ],
+      [
+        "alarm-2d-marker is-person-alarm maplibregl-marker maplibregl-marker-anchor-center",
+        "",
+        "选中5G-A基站一般告警，人员进入围界区",
+        536,
+        387,
+        0,
+        0
+      ],
+      [
+        "alarm-2d-marker maplibregl-marker maplibregl-marker-anchor-center",
+        "",
+        "选中5G-A基站严重告警，车辆进入跑道禁区",
+        710,
+        339,
+        0,
+        0
+      ],
+      [
+        "alarm-2d-marker maplibregl-marker maplibregl-marker-anchor-center",
+        "",
+        "选中5G-A基站一般告警，车辆进入围界区",
+        394,
+        315,
+        0,
+        0
+      ],
+      [
+        "authorized-target-marker maplibregl-marker maplibregl-marker-anchor-bottom caption-above",
+        "BS-EMP-001\n周宁",
+        null,
+        557,
+        310,
+        19,
+        23
+      ],
+      [
+        "authorized-target-marker maplibregl-marker maplibregl-marker-anchor-bottom",
+        "场务01\nVEH-001",
+        null,
+        625,
+        301,
+        19,
+        23
+      ]
+    ]
+  ],
+  [
+    "auth",
+    "授权人员\n姓名\n周宁\n工牌编号\nBS-EMP-001\n人员编号\nEMP-001\n岗位\n场务巡检员\n所属部门\n机场运行保障部\n联系电话\n138****0001\n准入授权\n授权区域\n全部管制区\n授权方式\n临时授权\n准入规则\n自确认生效起连续 8 小时\n生效时段\n12/18 16:30 – 12/19 00:30\n授权人员\n初始配置\n箭头表示移动方向\n跟踪\n取消授权",
+    {
+      "x": 734.6666870117188,
+      "y": 176.6666717529297,
+      "width": 194.66668701171875,
+      "height": 345.03126525878906
+    }
+  ],
+  [
+    "camera",
+    "雷视跟踪\n恢复自动\n未接入视频\n周宁\n指定目标"
+  ],
+  [
+    "closed",
+    "雷视跟踪\n恢复自动\n未接入视频\n周宁\n指定目标"
+  ],
+  [
+    "auto",
+    "雷视跟踪\n自动跟踪\n未接入视频\n人员告警 · 16:30:03\n最新告警"
+  ]
+]
